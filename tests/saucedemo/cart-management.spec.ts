@@ -4,7 +4,7 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Cart Management', () => {
-  test('Add, review, update, and remove cart items', async ({ page }) => {
+  test('Add, review, update, and remove cart items',{tag:['@e2e','@sanity','@regression']}, async ({ page }) => {
     // 1. Log in and add Sauce Labs Backpack.
     await page.goto('https://www.saucedemo.com/');
     await page.getByRole('textbox', { name: 'Username' }).fill('standard_user');

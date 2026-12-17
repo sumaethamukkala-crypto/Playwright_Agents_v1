@@ -4,7 +4,7 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Checkout', () => {
-  test('Complete checkout and validate required fields', async ({ page }) => {
+  test('Complete checkout and validate required fields',{tag:['@e2e','@regression']}, async ({ page }) => {
     // 1. Add Sauce Labs Backpack, open the cart, and click Checkout.
     await page.goto('https://www.saucedemo.com/');
     await page.getByRole('textbox', { name: 'Username' }).fill('standard_user');

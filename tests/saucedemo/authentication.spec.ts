@@ -4,7 +4,7 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Authentication', () => {
-  test('Login, logout, and invalid login', async ({ page }) => {
+  test('Login, logout, and invalid login', {tag:['@smoke','@regression']},async ({ page }) => {
     // 1. Navigate fresh to https://www.saucedemo.com/.
     await page.goto('https://www.saucedemo.com/');
     await expect(page.getByRole('textbox', { name: 'Username' })).toBeVisible();

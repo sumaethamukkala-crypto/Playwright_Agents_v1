@@ -4,7 +4,7 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Product Details', () => {
-  test('View a product and return to inventory', async ({ page }) => {
+  test('View a product and return to inventory',{tag:['@smoke','@regression']}, async ({ page }) => {
     // 1. Open Sauce Labs Backpack from inventory.
     await page.goto('https://www.saucedemo.com/');
     await page.getByRole('textbox', { name: 'Username' }).fill('standard_user');
